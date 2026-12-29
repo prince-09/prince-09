@@ -1,49 +1,45 @@
-## Hi there 👋
+# Hi, I'm Prince Sinha 👋
 
-### I am Prince Sinha 👑, Software Engineer 🧑🏼‍💻 from Patna, Bihar
+**Full-stack engineer, strongest on the backend, with 4+ years of experience building production software for healthcare and finance startups.**
 
-#### Education 🎓
-- Curently pursuing B.Tech in CSE from National Institute of Technology Patna 🏫
-- Secondary education from Krishna Public School.
+I take projects from requirements to deployment: backend APIs, web and mobile apps, payments, third-party integrations, and AI features.
 
-### Skills 🦄
-- Java, NodeJS, Kotlin 🧑🏻‍🏫
-- ReactJS, Javascript, HTML, CSS, Mongo
-- Prject Management, Competitive Programming.
-- Ofcourse Googling 😂
+📌 Available for project-based work · 📍 India, working remotely with US teams
 
-### Work Experience 💼
-- Smiles.ai - Software Engineer Intern.
-  - Worked on JAM stack for an end to feature delivery using ReactJS and Python
-  - Use Jest and enzyme for writing tests, leveraged GraphQL API, and integrated into Vercel app
+## Selected work
 
-- ViralMeme - Android Developer 🤖
-  - Developed a Social media android app in Java with 15000+ installations.
-  - Worked on MVVM Architecture,  REST API handling, and authorization.
+- **AI search in healthcare:** shipped retrieval-based search over patient records, serving 10 client deployments and about 50,000 patients
+- **API performance:** cut a heavily used API from 10 seconds to 1 second by removing repeated database queries
+- **Data processing:** made a key step of a daily finance job 16x faster, replacing about 2,100 database calls with 3 bulk queries
+- **Security and access:** built audit trails and access controls that supported a healthcare company's SOC 2 and FHIR work, and added device verification to a finance app
+- **Payments:** integrated 4 payment gateways with EMI support, improving checkout success by 25%
 
-### Ask me about 🧐
-- Bugs in your web code 🕸
-- About android
-- Content Creation ✍🏻
+## Projects
 
-### Pronouns - He/Him 🖥
+| Project | What it does | Built with |
+|---|---|---|
+| [Clipfire](https://clipfire.vercel.app) | Turns long videos into short vertical clips | Next.js, Node.js, OpenAI, FFmpeg |
+| [Statement Converter](https://statementconverter.mainthreaded.com) | Converts PDF statements to Excel or CSV in the browser | In-browser processing |
+| [Utilix](https://utilix.online) | Fast, privacy-first online tools | Reusable plugin system |
 
-### How to reach me 🤝
-- My Email Ids - princesinha7072@gmail.com or princes.ug8.cs@nitp.ac.in
-- Linkedin : [Prince Sinha](https://www.linkedin.com/in/prince-sinha-90a83b180/)
-- Instagram : [Prince-09](https://www.instagram.com/__prince09/)
+## Tech I use
 
-## I would love to connect with new people like you, feel free to reach out.
-<!--
-**prince-09/prince-09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Backend:** Node.js, Express, Python, FastAPI, Django, Flask
+- **Frontend and mobile:** React, Next.js, React Native, TypeScript, Tailwind CSS
+- **AI:** OpenAI APIs, AI agents, RAG, ChromaDB, vector search, MCP
+- **Data and cloud:** PostgreSQL, MongoDB, AWS (Lambda, SQS, S3, ECS), GCP, Docker
+- **Integrations:** Razorpay, Cashfree, PayU, Shopify, WhatsApp, Plaid, Google Calendar
 
-Here are some ideas to get you started:
+## How I can help
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- Get AI-built apps ready for real users: login, permissions, payments, and deployment
+- Automate a repetitive workflow with AI and your existing tools
+- Fix slow APIs and database queries
+
+## Background
+
+Computer Science, National Institute of Technology Patna (2018–2022) · CodeChef 4★ · HackerRank 6★
+
+## Get in touch
+
+📫 [princesinha7072@gmail.com](mailto:princesinha7072@gmail.com)
